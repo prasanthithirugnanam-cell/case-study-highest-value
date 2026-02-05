@@ -1,0 +1,6 @@
+class Max3{
+ public static void main(String[] a){
+  int x=5,y=8,z=9;
+  System.out.print(x>y && x>z ? x : (y>z ? y : z));
+ }
+}
